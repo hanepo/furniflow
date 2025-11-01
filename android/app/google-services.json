@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "136976454987",
+    "project_id": "furniflowapps",
+    "storage_bucket": "furniflowapps.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:136976454987:android:1025921f6cc635306bc4ce",
+        "android_client_info": {
+          "package_name": "com.example.furniflow_apps"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "136976454987-eumbnb73e84m7k7uh0qbi04klpf1c4r7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYyBJe7Wa_YhATDTUxxIAJ7Q-mvyGEM_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "136976454987-eumbnb73e84m7k7uh0qbi04klpf1c4r7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
